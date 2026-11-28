@@ -1265,4 +1265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/mumukshapant/leetcode-practise/tree/master/0239-sliding-window-maximum) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/mumukshapant/leetcode-practise/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->

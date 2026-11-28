@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3081-minimum-array-length-after-pair-removals](https://github.com/mumukshapant/leetcode-practise/tree/master/3081-minimum-array-length-after-pair-removals) |
 | [3206-find-common-elements-between-two-arrays](https://github.com/mumukshapant/leetcode-practise/tree/master/3206-find-common-elements-between-two-arrays) |
 | [3227-find-missing-and-repeated-values](https://github.com/mumukshapant/leetcode-practise/tree/master/3227-find-missing-and-repeated-values) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/mumukshapant/leetcode-practise/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Two Pointers
 |  |
 | ------- |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2436-make-array-zero-by-subtracting-equal-amounts](https://github.com/mumukshapant/leetcode-practise/tree/master/2436-make-array-zero-by-subtracting-equal-amounts) |
 | [2502-sort-the-people](https://github.com/mumukshapant/leetcode-practise/tree/master/2502-sort-the-people) |
 | [2561-rearranging-fruits](https://github.com/mumukshapant/leetcode-practise/tree/master/2561-rearranging-fruits) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/mumukshapant/leetcode-practise/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Math
 |  |
 | ------- |
@@ -658,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1646-kth-missing-positive-number](https://github.com/mumukshapant/leetcode-practise/tree/master/1646-kth-missing-positive-number) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/mumukshapant/leetcode-practise/tree/master/1851-minimum-interval-to-include-each-query) |
 | [3081-minimum-array-length-after-pair-removals](https://github.com/mumukshapant/leetcode-practise/tree/master/3081-minimum-array-length-after-pair-removals) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/mumukshapant/leetcode-practise/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -669,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/mumukshapant/leetcode-practise/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/mumukshapant/leetcode-practise/tree/master/0724-find-pivot-index) |
 | [1094-car-pooling](https://github.com/mumukshapant/leetcode-practise/tree/master/1094-car-pooling) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/mumukshapant/leetcode-practise/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Sliding Window
 |  |
 | ------- |
@@ -685,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/mumukshapant/leetcode-practise/tree/master/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1549-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/mumukshapant/leetcode-practise/tree/master/1549-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2112-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/mumukshapant/leetcode-practise/tree/master/2112-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/mumukshapant/leetcode-practise/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -944,6 +949,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2561-rearranging-fruits](https://github.com/mumukshapant/leetcode-practise/tree/master/2561-rearranging-fruits) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/mumukshapant/leetcode-practise/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [3081-minimum-array-length-after-pair-removals](https://github.com/mumukshapant/leetcode-practise/tree/master/3081-minimum-array-length-after-pair-removals) |
+| [3413-maximum-coins-from-k-consecutive-bags](https://github.com/mumukshapant/leetcode-practise/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 ## Quickselect
 |  |
 | ------- |

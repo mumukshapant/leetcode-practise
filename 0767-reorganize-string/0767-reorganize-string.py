@@ -1,9 +1,6 @@
 class Solution(object):
     def reorganizeString(self, s):
-        """
-        :type s: str
-        :rtype: str
-        """
+
         n=len(s)
         if n==1 : 
             return s 

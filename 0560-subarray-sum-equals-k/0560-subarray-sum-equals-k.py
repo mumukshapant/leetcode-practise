@@ -1,19 +1,17 @@
 class Solution(object):
     def subarraySum(self, nums, k):
-        """
-        :type nums: List[int]
-        :type k: int
-        :rtype: int
-        """
-        currsum=0 
-        count=0 
-        map={}
-        map[0]=1
+        l = 0
+        currsum = 0
+        count = 0
 
-        for i in nums: 
-            
-            currsum+=i 
-            if currsum-k in map: 
-                count+=map.get(currsum-k)
-            map[currsum]=map.get(currsum,0)+1
+        for r in range(len(nums)):
+            currsum += nums[r]
+
+            while currsum > k and l <= r:
+                currsum -= nums[l]
+                l += 1
+
+            if currsum == k:
+                count += 1
+
         return count

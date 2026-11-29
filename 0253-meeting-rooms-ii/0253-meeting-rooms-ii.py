@@ -1,36 +1,24 @@
-class Solution(object):
-    def minMeetingRooms(self, nums):
-        """
-        :type intervals: List[List[int]]
-        :rtype: int
-        """
-        nums.sort(key=lambda x:x[0])
+class Solution:
+    def minMeetingRooms(self, nums: list[list[int]]) -> int:
+        nums.sort(key= lambda x : x[0])
+        # 0,30 ; 5,10; 15,20 
 
-        count=0 
-        start=[]
-        end = [] 
-        for i in range(len(nums)): 
-            start.append(nums[i][0])
-            end.append(nums[i][1])
-
-        start.sort()
-        end.sort() 
-        res=0
-
-        # start = [0,5,10]
-        # end = [10,15,30]
-        i,j=0,0
-        while i< (len(nums)) and j <len(nums): 
-            if start[i]<end[j]: 
-                count+=1
-                i+=1
-            else: 
-                count-=1
-                j+=1
-
-            res= max(count, res)
-
-
-        return res
-
+        if len(nums)==1 : 
+            return 1
         
+        pq=[] 
+        heapq.heappush(pq,nums[0][1])
+        prev= nums[0] # 0,30 
+        count=1
+
+        for i in range(1,len(nums)): 
+            curr=nums[i] #5,10 
+            if pq[0] <= curr[0]: 
+                heapq.heappop(pq)
+               
+            heapq.heappush(pq,curr[1])
+
+        return len(pq)
+
+
+            

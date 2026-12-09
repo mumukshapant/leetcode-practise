@@ -5,19 +5,27 @@ class Solution(object):
         :type k: int
         :rtype: List[int]
         """
-        freq=Counter(nums)
-        # buckets= [[]]
-        buckets = [[] for _ in range(len(nums) + 1)]
-        for num, frequency in freq.items(): 
-            buckets[frequency].append(num)
+       
         
+        arr=[ [] for _ in range(len(nums)+1) ]
+        print(arr)
+        
+        
+        '''
+        1--3
+        2--2 
+        3--1 
+        '''
+        for ch,freq in Counter(nums).items(): 
+            arr[freq].append(ch)
         res=[]
-        for b in buckets[::-1]: 
-            for num in b: 
-                res.append(num)
-                k-=1
-            
-            if k==0: 
+
+        for i in range(len(arr)-1,-1,-1): 
+            if arr[i]: 
+                res.extend(arr[i]) # adds individual elements to the result.
+            if len(res)>=k: 
                 return res
+          
 
 
+        

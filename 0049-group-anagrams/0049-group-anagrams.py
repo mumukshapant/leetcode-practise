@@ -4,14 +4,16 @@ class Solution(object):
         :type strs: List[str]
         :rtype: List[List[str]]
         """
-        dict={}
-        for s in strs:  # s= eat 
-           # sort= ''.join(sorted(s))
-            sort= tuple(sorted(s))
+        if strs =="": 
+            return ""
+        
+        sorted_words = ["".join(sorted(w)) for w in strs] #nlogn 
+        map=defaultdict(list) # space : O(n) 
+        
+        for word, s in zip(sorted_words, strs):
+            map[word].append(s)
+        
+        return map.values()
 
-            if sort in dict: 
-                dict[sort].append(s)
-            else : 
-                dict[sort]= [s] 
 
-        return dict.values()
+            

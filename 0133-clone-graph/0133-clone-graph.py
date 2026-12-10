@@ -8,28 +8,25 @@ class Node(object):
 
 class Solution(object):
     def cloneGraph(self, node):
-        """
-        :type node: Node
-        :rtype: Node
-        """
+
         if not node: 
             return None 
         
-        vis={}
-        
+        # node is the starting node , eg 1
+
+        vis={} 
+
         def dfs(node): 
-            if node in vis:
+            if node in vis : 
                 return vis[node]
-                
-            new_clone = Node(node.val)
-            vis[node] = new_clone
 
-            for nei in node.neighbors:
-                new_clone.neighbors.append(dfs(nei))
-            
-            return new_clone
-        return dfs(node)
+            newnode = Node(node.val)
+            vis[node]= newnode 
 
+            for nei in node.neighbors: 
+                #newnei = Node(nei.val)
+                newnode.neighbors.append(dfs(nei))
 
-
+            return newnode
         
+        return dfs(node)

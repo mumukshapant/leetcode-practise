@@ -4,26 +4,22 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[List[int]]
         """
-        curr=[]
-        res=[]
+        # recursion with memoization - because we dont need duplicates 
+        curr, res= [],[]
 
-        def helper(i): 
-            if i>=len(nums): 
+        def helper(index): 
+            if index==len(nums) : 
                 res.append(curr[:])
-                return res
-
-            curr.append(nums[i])
-            helper(i+1)
-            curr.pop()
-            helper(i+1)
+                return res 
             
-        helper(0)
-        return res
-    
-    # TIME Complexity 
-    '''
-        2^n - for every element 2 choice: include or not include
-        This needs to be done n times ( height = n) 
+            curr.append(nums[index]) #include
+            helper(index+1)
 
-        time Complexity = n*2^n
-    '''
+            curr.remove(nums[index]) #exclude
+            helper(index+1)
+        
+        helper(0)
+        return res 
+
+
+
